@@ -1,1 +1,1 @@
-Welcome to the Learn and Hire Event
+Welcome Day 2 
